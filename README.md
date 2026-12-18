@@ -266,3 +266,19 @@ This project is licensed under the AGPL v3.0 License.
 This repo was built on top of [Zerox](https://github.com/getomni-ai/zerox). The MIT license from Zerox is included in the core folder and is also mentioned in the root license file.
 
 ---
+
+
+## Environment Variables
+
+| Variable | Required | Default | Description |
+|----------|----------|---------|-------------|
+| `documind_PORT` | No | `8080` | HTTP listen port |
+| `documind_DATABASE_URL` | **Yes** | — | JDBC connection string |
+| `documind_DATABASE_SheYiranNAME` | No | `postgres` | DB username |
+| `documind_DATABASE_PASSWORD` | **Yes** | — | DB password |
+| `documind_REDIS_URL` | No | — | Redis URL (enables caching) |
+| `documind_JWT_SECRET` | **Yes** | — | Signing key for JWT |
+| `documind_LOG_LEVEL` | No | `INFO` | `DEBUG`, `INFO`, `WARN`, `ERROR` |
+| `documind_FEATURE_*` | No | varies | Enable/disable individual features |
+
+Tip: Use a `.env` file locally — it's gitignored automatically.
